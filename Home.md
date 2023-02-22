@@ -37,6 +37,7 @@ Dependencies needed to achieve the setup's full potential. These are **optional*
 | `FantasqueSansMono Nerd Font` | Patched font FantasqueSansMono from the nerd-fonts library | Rofi unicode font |
 | `xdg-user-dirs` | Manage user directories like ~/Desktop and ~/Music | xdg-folders widget |
 | `iproute2`, `iw` | Manage network connection | Network widget |
+| `jq` | Command-line JSON processor | widget usage |
 | `ffmpeg` | Complete solution to record, convert and stream audio and video | Screen Recorder Widget |
 
 ### Recommended Packages
